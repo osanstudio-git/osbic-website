@@ -194,7 +194,13 @@
       "sub": "Experienced professionals committed to delivering excellence.",
       "roles": {
         "businessDevelopmentManager": "Business Development Manager",
-        "businessDevelopmentExecutive": "Business Development Executive"
+        "businessDevelopmentExecutive": "Business Development Executive",
+        "generalManager": "General Manager",
+        "accountsManager": "Accounts Manager",
+        "marketingManager": "Marketing Manager",
+        "branchManager": "Branch Manager",
+        "proHead": "PRO Head",
+        "pro": "PRO"
       }
     },
     "pro": {

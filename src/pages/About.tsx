@@ -72,9 +72,16 @@ export default function About() {
     {
       name: "Ayoob Saleem",
       image: "/images/TEAM/ayoob.5.webp",
-      roleKey: "about.team.roles.businessDevelopmentManager",
+      roleKey: "about.team.roles.generalManager",
       objectPosition: "center center",
       expertise: ["Business Setup", "CR Registration", "Investor Visa"],
+    },
+    {
+      name: "Amjaad",
+      image: "/images/TEAM/amjaad.webp",
+      roleKey: "about.team.roles.branchManager",
+      objectPosition: "center center",
+      expertise: ["Business Setup", "PRO Services", "Client Support"],
     },
     {
       name: "Suvaid Mahmood",
@@ -142,7 +149,7 @@ export default function About() {
     {
       name: "Aadil",
       image: "/images/TEAM/AADIL-1.webp",
-      roleKey: "about.team.roles.businessDevelopmentExecutive",
+      roleKey: "about.team.roles.accountsManager",
       objectPosition: "center center",
       expertise: ["Visa Processing", "ROP Services", "Labor Approvals"],
     },
@@ -159,13 +166,6 @@ export default function About() {
       roleKey: "about.team.roles.businessDevelopmentExecutive",
       objectPosition: "center center",
       expertise: ["Admin Support", "Client Management", "Operations"],
-    },
-    {
-      name: "Amjaad",
-      image: "/images/TEAM/amjaad.webp",
-      roleKey: "about.team.roles.businessDevelopmentExecutive",
-      objectPosition: "center center",
-      expertise: ["Business Setup", "PRO Services", "Client Support"],
     },
     {
       name: "Ajmal",
@@ -198,21 +198,21 @@ export default function About() {
     {
       name: "Al Muethasim Al Hadi",
       image: "/images/TEAM/Muthasim.webp",
-      roleKey: "about.team.roles.businessDevelopmentExecutive",
+      roleKey: "about.team.roles.pro",
       objectPosition: "center center",
       expertise: ["Government Liaison", "PRO Services", "MoCI Services"],
     },
     {
       name: "Shahad P P",
-      image: "/images/TEAM/Shahad.webp",
-      roleKey: "about.team.roles.businessDevelopmentExecutive",
+      image: "/images/TEAM/Shahad-1.webp",
+      roleKey: "about.team.roles.marketingManager",
       objectPosition: "center center",
       expertise: ["Business Licensing", "Company Formation", "Investor Visas"],
     },
     {
       name: "Said Hashil Said Al Hasani",
       image: "/images/TEAM/Said.webp",
-      roleKey: "about.team.roles.businessDevelopmentExecutive",
+      roleKey: "about.team.roles.proHead",
       objectPosition: "center center",
       expertise: ["Local Sponsorship", "Government Portals", "Business Advisory"],
     }

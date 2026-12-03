@@ -189,7 +189,13 @@
     "sub": "محترفون ذوو خبرة ملتزمون بتقديم التميز.",
     "roles": {
       "businessDevelopmentManager": "مدير تطوير الأعمال",
-      "businessDevelopmentExecutive": "تنفيذي تطوير أعمال"
+      "businessDevelopmentExecutive": "تنفيذي تطوير أعمال",
+      "generalManager": "المدير العام",
+      "accountsManager": "مدير الحسابات",
+      "marketingManager": "مدير التسويق",
+      "branchManager": "مدير الفرع",
+      "proHead": "رئيس قسم العلاقات الحكومية",
+      "pro": "مندوب علاقات حكومية"
     }
   },
   "pro": {

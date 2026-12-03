@@ -192,7 +192,13 @@
     "sub": "حرفه‌ای‌های با تجربه متعهد به ارائه برتری.",
     "roles": {
       "businessDevelopmentManager": "مدیر توسعه کسب‌وکار",
-      "businessDevelopmentExecutive": "مجری توسعه کسب‌وکار"
+      "businessDevelopmentExecutive": "مجری توسعه کسب‌وکار",
+      "generalManager": "مدیر عامل",
+      "accountsManager": "مدیر حسابداری",
+      "marketingManager": "مدیر بازاریابی",
+      "branchManager": "مدیر شعبه",
+      "proHead": "رئیس بخش روابط دولتی",
+      "pro": "کارشناس روابط دولتی"
     }
   },
   "pro": {
